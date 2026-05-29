@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MembroPro - Conteudo por assinatura</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <aside class="sidebar" aria-label="Menu principal">
+      <a class="brand" href="#home" aria-label="MembroPro">
+        <span class="brand-mark">M</span>
+        <span>
+          <strong>MembroPro</strong>
+          <small>by MatheusDevPrado</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Secoes">
+        <button class="nav-button active" data-view="home" type="button">
+          <span class="icon">◆</span>
+          <span>Visao</span>
+        </button>
+        <button class="nav-button" data-view="members" type="button">
+          <span class="icon">▦</span>
+          <span>Membros</span>
+        </button>
+        <button class="nav-button" data-view="content" type="button">
+          <span class="icon">▶</span>
+          <span>Conteudos</span>
+        </button>
+        <button class="nav-button" data-view="checkout" type="button">
+          <span class="icon">$</span>
+          <span>Planos</span>
+        </button>
+        <button class="nav-button" data-view="admin" type="button">
+          <span class="icon">⚙</span>
+          <span>Painel</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-panel">
+        <span>Sua marca</span>
+        <strong>MatheusDevPrado</strong>
+        <p>Produto pronto para virar SaaS de criadores.</p>
+      </div>
+    </aside>
+
+    <main class="app">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Area de membros</p>
+          <h1>Venda aulas, posts privados e comunidades por assinatura.</h1>
+        </div>
+        <button class="primary-action" data-open-login type="button">Entrar como membro</button>
+      </header>
+
+      <section class="metrics" aria-label="Resumo do produto">
+        <article>
+          <span>Receita mensal</span>
+          <strong id="revenueMetric">R$ 2.940</strong>
+          <small>simulacao com 84 membros</small>
+        </article>
+        <article>
+          <span>Membros</span>
+          <strong id="memberMetric">84</strong>
+          <small>ativos no plano</small>
+        </article>
+        <article>
+          <span>Conteudos</span>
+          <strong id="contentMetric">12</strong>
+          <small>aulas e posts privados</small>
+        </article>
+        <article>
+          <span>Comissao</span>
+          <strong>8%</strong>
+          <small>modelo alternativo</small>
+        </article>
+      </section>
+
+      <section class="view active" id="home">
+        <div class="hero-band">
+          <div>
+            <p class="eyebrow">Para professores, mentores e criadores</p>
+            <h2>Crie uma vitrine publica e entregue conteudo privado para quem paga.</h2>
+            <p>O MVP simula o fluxo principal: planos, login, biblioteca de aulas, posts privados e painel do criador.</p>
+            <div class="hero-actions">
+              <button class="primary-action" data-switch="checkout" type="button">Ver planos</button>
+              <button class="text-button" data-switch="content" type="button">Ver area privada</button>
+            </div>
+          </div>
+          <div class="product-preview" aria-label="Previa do produto">
+            <div class="preview-header">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="preview-body">
+              <strong>Comunidade Premium</strong>
+              <p>Aulas semanais, materiais e lives para membros.</p>
+              <div class="preview-list">
+                <span>Aula liberada</span>
+                <span>Post privado</span>
+                <span>Live marcada</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" id="members">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Login simulado</p>
+            <h2>Experiencia do membro</h2>
+          </div>
+          <button class="primary-action" data-open-login type="button">Fazer login</button>
+        </div>
+        <div class="member-state" id="memberState"></div>
+      </section>
+
+      <section class="view" id="content">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Biblioteca privada</p>
+            <h2>Aulas e posts para assinantes</h2>
+          </div>
+          <button class="text-button" id="copyContentPlan" type="button">Copiar grade</button>
+        </div>
+        <div class="content-grid" id="contentGrid"></div>
+      </section>
+
+      <section class="view" id="checkout">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Monetizacao</p>
+            <h2>Planos para o criador vender</h2>
+          </div>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card">
+            <span>Starter</span>
+            <strong>R$ 29,90</strong>
+            <small>por criador/mês</small>
+            <p>Pagina publica, login simulado e ate 20 conteudos.</p>
+            <button type="button">Comecar</button>
+          </article>
+          <article class="price-card featured">
+            <span>Creator</span>
+            <strong>R$ 59,90</strong>
+            <small>por criador/mês</small>
+            <p>Area de membros, planos, aulas, posts e relatorios basicos.</p>
+            <button type="button">Assinar</button>
+          </article>
+          <article class="price-card">
+            <span>Comissao</span>
+            <strong>8%</strong>
+            <small>por assinatura vendida</small>
+            <p>Sem mensalidade fixa: cobre uma porcentagem da receita do criador.</p>
+            <button type="button">Usar comissao</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="view" id="admin">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Painel do criador</p>
+            <h2>Publicar conteudo</h2>
+          </div>
+        </div>
+        <form class="admin-form" id="contentForm">
+          <label>
+            Titulo
+            <input id="contentTitle" type="text" placeholder="Nova aula ou post" required />
+          </label>
+          <label>
+            Tipo
+            <select id="contentType">
+              <option value="Aula">Aula</option>
+              <option value="Post">Post privado</option>
+              <option value="Live">Live</option>
+              <option value="Material">Material</option>
+            </select>
+          </label>
+          <label>
+            Descricao
+            <textarea id="contentDescription" placeholder="Explique o que o membro vai receber" required></textarea>
+          </label>
+          <button class="primary-action" type="submit">Publicar</button>
+        </form>
+      </section>
+
+      <footer class="footer">
+        <strong>MembroPro</strong>
+        <span>Produto criado por MatheusDevPrado</span>
+      </footer>
+    </main>
+
+    <dialog class="modal" id="loginModal">
+      <form id="loginForm" method="dialog">
+        <div class="modal-header">
+          <div>
+            <p class="eyebrow">Entrar</p>
+            <h2>Acesso do membro</h2>
+          </div>
+          <button class="icon-button" data-close-login type="button" aria-label="Fechar">×</button>
+        </div>
+        <label>
+          Nome
+          <input id="loginName" type="text" value="Aluno Premium" required />
+        </label>
+        <label>
+          E-mail
+          <input id="loginEmail" type="email" value="aluno@email.com" required />
+        </label>
+        <button class="primary-action full" type="submit">Entrar na area</button>
+      </form>
+    </dialog>
+
+    <script src="app.js"></script>
+  </body>
+</html>
